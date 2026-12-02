@@ -11,7 +11,7 @@ export const Services = [
     },
     {
         numero : 3 ,
-        titre : "MARkT",
+        titre : "Marketing",
         description : "Marketing"
     },
     {

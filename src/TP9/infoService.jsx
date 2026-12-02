@@ -1,9 +1,9 @@
-import { useState } from "react" ;
+// import { useState } from "react" ;
 import { Services } from "./data" ; 
-import { Personnels } from './data' ; 
 
-export function InfoService(){
-const[ser,setserv] = useState(Services[0].numero) ;
+
+export function InfoService({ser,setserv,list}){
+
 const S = Services.find((y)=>y.numero == ser && ser !== '')
     
     return(
@@ -17,9 +17,8 @@ const S = Services.find((y)=>y.numero == ser && ser !== '')
                 <p> Numero : {S.numero}</p>
                 <p> Titre: {S.titre}</p>
                 <p> Description : {S.description}</p>
-                <p> Nombre de Personels : {Personnels.filter((e)=>e.ServiceId == S.numero).length}</p>
+                <p> Nombre de Personels : {list.filter((e)=>e.ServiceId == S.numero).length}</p>
             </div>
-            
         </div> 
     )
 }
