@@ -1,0 +1,23 @@
+.info .h2{
+    color: red;
+    font-family: 'Courier New', Courier, monospace;
+}
+.info form{
+    background-color: bisque;
+    padding: 10px;
+}
+.info form input{
+    border-radius: 5px;
+    padding: 7px;
+    width: auto;
+    height: auto;
+}
+.info form button{
+    padding: 5px;
+    color: rgb(9, 7, 7);
+    background-color: green;
+}
+.info fieldset legend{
+    color: aqua;
+    font-size: 20px;
+}

@@ -1,4 +1,5 @@
 import { createRoot } from 'react-dom/client'
+import { Provider } from 'react-redux'
 
 //  import App from './TP1/App' '
 // import { App } from './TP2/App'
@@ -15,23 +16,30 @@ import { createRoot } from 'react-dom/client'
 // import { App } from './test5controle/app' controle 1 test 5
 // import  App  from './TP7/app' controle 2 test 1  
 // import {App} from './TP8/app' TP 8 de lmaudni 
-import {App} from './TP9/app'
+// import {App} from './TP9/app' TP9 9 de maudn 
+// import { App } from './testJAM/app'
+// import {App} from './reduce/app'  hado dyal reduxe 
+// import store from './reduce/store'
 
+// import App from './game/app' 
+
+// import App from './state/app' 
+// import {App} from './GestionLivre/app'
+// import {Event} from './Event/event' 
+// import {App} from './Event/app' test de jamaoui
+// import {App} from './redux2/app' redux2 
+import {App} from './redux3/app'
 createRoot(document.getElementById('root')).render(
-  // <App></App> TP1
-  // <App/> TP2 
+    // <Provider store={store}>
+    //   <App/>
+    // </Provider>
 
-  // <App/>
-  // <App/>
-  // <App/>
-  // <FormGrande/>
-  // <App/> de maudni 27/10/26
-  // <App/> Controle 1 test 1 
-  // <App/> controle 1 test 2 
-  // <App /> controle 1 test 3
-  // <App /> controle 1 test 4
-  // <App/> controle 1 test 5 
-  // <App/> controle 2 test 1 
-  // <App /> TP 8 de lmaudni 
-  <App/>
-)
+    // <App/> 
+    // <App/>  
+    // <App/> 
+    // <Event/> 
+    // <App/>
+    // <App/> redux2 
+    <App/>
+  
+);
