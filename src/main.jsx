@@ -28,7 +28,8 @@ import { Provider } from 'react-redux'
 // import {Event} from './Event/event' 
 // import {App} from './Event/app' test de jamaoui
 // import {App} from './redux2/app' redux2 
-import {App} from './redux3/app'
+// import {App} from './redux3/app' redux3
+import {App} from './examen/app' 
 createRoot(document.getElementById('root')).render(
     // <Provider store={store}>
     //   <App/>
@@ -40,6 +41,8 @@ createRoot(document.getElementById('root')).render(
     // <Event/> 
     // <App/>
     // <App/> redux2 
+    // <App/> redux3 
     <App/>
+
   
 );

@@ -1,7 +1,7 @@
 import { useSelector } from "react-redux";
 import { useState } from "react";
 import {niveaux,domaines} from './data'
-import { Afficher } from "./afficher";
+import { Afficher } from "./afficher";1
 export function Rechercher(){
     const lesFormations = useSelector(
         state=>state.gestionformation.liste_formation
