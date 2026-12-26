@@ -1,26 +1,3 @@
-// import AjouterProduit from "./AjouterProduit";
-// import "./App.css";
-// import ListProduit from "./ListProduit";
-// import SearchProduct from "./SearchProduct";
-// import UpdateProduct from "./UpdateProduct";
-// import { BrowserRouter } from "react-router-dom";
-// export default function App(){
-
-//     return <div className="container">
-//     <div className="top">
-//     <SearchProduct></SearchProduct>
-//     <AjouterProduit></AjouterProduit>
-      
-//     </div>
-
-//     <div className="bottom">
-    
-//       <ListProduit/>
-//       <UpdateProduct></UpdateProduct>
-//     </div>
-// </div>
-// }
-
 import AjouterProduit from "./AjouterProduit";
 import "./App.css";
 import ListProduit from "./ListProduit";
