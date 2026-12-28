@@ -1,22 +1,32 @@
-import livres from './data'
+import {livres} from './data'
 import { createSlice } from "@reduxjs/toolkit";
 export const Slice = createSlice({
-    name:'Livres',
+    name:'bibliotique',
     initialState:{
         Listes_Livres : livres ,
+        selection_livre : null,
+        titre_recherche:''
     },
     reducers:{
         ajouter_Livres:(state,action)=>{
             state.Listes_Livres.push(action.payload)
         },
-        Spprimer_Livres:(state,action)=>{
+        Supprimer_Livres:(state,action)=>{
             state.Listes_Livres = state.Listes_Livres.filter((p)=>{
-                p.id !== action.payload
+                return p.id !== action.payload
             });
+        },
+        selection_livre:(state,action)=>{
+            state.selection_livre = state.selection_livre.find((e)=>
+            e.id === action.payload 
+        )
+        },
+        rechercher_titre:(state,action)=>{
+            state.titre_recherche = action.payload
         },
         Modifier_livres:(state,action)=>{
             const Personne = state.Listes_Livres.find((e)=>
-                p.titre === action.payload
+                e.titre === action.payload.id
             );
             if(Personne){
                 Personne.titre = action.payload.titre;
@@ -27,4 +37,4 @@ export const Slice = createSlice({
 
     }
 })
-export const{ajouter_Livres,Spprimer_Livres,Modifier_livres} = Slice.actions ;
+export const{ajouter_Livres,Supprimer_Livres,Modifier_livres,selection_livre,rechercher_titre} = Slice.actions ;

@@ -1,5 +1,6 @@
-import { createRoot } from 'react-dom/client'
+import { createRoot }  from 'react-dom/client'
 import { Provider } from 'react-redux'
+import { BrowserRouter } from "react-router-dom";
 
 //  import App from './TP1/App' '
 // import { App } from './TP2/App'
@@ -32,7 +33,9 @@ import { Provider } from 'react-redux'
 // import {App} from './examen/app'  exmaen 
 // import App from './GestionProduit/App'
 // import store  from './GestionProduit/store';
-import App  from './Portfolio_achraf/App';
+// import App  from './Portfolio_achraf/App'; 
+import {Store} from './Mini_Project/store'
+import {App} from './Mini_Project/App'
 createRoot(document.getElementById('root')).render(
     // <Provider store={store}>
     //   <App/>
@@ -49,7 +52,14 @@ createRoot(document.getElementById('root')).render(
     // <Provider store={store}>
     //     <App/>
     // </Provider>
-    <App/>
+    // <App/> 
+    <BrowserRouter>
+        <Provider store={Store}>
+            <App/>
+        </Provider>
+    </BrowserRouter>
+
+    
 
   
 );
