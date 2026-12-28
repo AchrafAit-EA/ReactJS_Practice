@@ -17,7 +17,7 @@ export const Slice = createSlice({
             });
         },
         selection_livre:(state,action)=>{
-            state.selection_livre = state.selection_livre.find((e)=>
+            state.selection_livre = state.Listes_Livres.find((e)=>
             e.id === action.payload 
         )
         },
@@ -25,9 +25,9 @@ export const Slice = createSlice({
             state.titre_recherche = action.payload
         },
         Modifier_livres:(state,action)=>{
-            const Personne = state.Listes_Livres.find((e)=>
-                e.titre === action.payload.id
-            );
+            const Personne = state.Listes_Livres.find((e)=>(
+                e.id === action.payload.id
+            ));
             if(Personne){
                 Personne.titre = action.payload.titre;
                 Personne.auteur = action.payload.auteur;

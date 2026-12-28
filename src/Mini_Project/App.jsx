@@ -7,9 +7,10 @@ export function App(){
     return (
         <>
             <nav>
-                <Link to="/">lister les livres </Link> <br />
-                <Link to="/Ajouter">ajouter</Link> <br />
-                <Link to="/Rechercher">rechercher</Link> <br />
+                <Link to="/">lister les livres </Link>,
+                <Link to="/Ajouter">ajouter</Link> ,
+                <Link to="/Rechercher">rechercher</Link> ,
+                <Link to="/modifier" >Modifier</Link>
             </nav>
             <Routes>
                 <Route path="/" element={<Afficher/>}/>
