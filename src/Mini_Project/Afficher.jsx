@@ -6,7 +6,7 @@ export function Afficher(){
     const dispatch = useDispatch();
     const navigate = useNavigate();
     function suprimer(id){
-        dispatch(Supprimer_Livres(id))
+        dispatch(Supprimer_Livres(id));
     }
     const recherche = useSelector(state=>state.gestions_Livres.titre_recherche) ;
     const resultat =  formations.filter((e)=>(e.titre.toLowerCase().includes(recherche.toLowerCase())));
