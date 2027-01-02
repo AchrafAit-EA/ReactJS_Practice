@@ -34,8 +34,10 @@ import { BrowserRouter } from "react-router-dom";
 // import App from './GestionProduit/App'
 // import store  from './GestionProduit/store';
 // import App  from './Portfolio_achraf/App'; 
-import {Store} from './Mini_Project/store'
-import {App} from './Mini_Project/App'
+// import {Store} from './Mini_Project/store'
+// import {App} from './Mini_Project/App'  
+// import ListeProduits from './api/Produit' 
+import App  from './api/app';
 createRoot(document.getElementById('root')).render(
     // <Provider store={store}>
     //   <App/>
@@ -53,11 +55,15 @@ createRoot(document.getElementById('root')).render(
     //     <App/>
     // </Provider>
     // <App/> 
-    <BrowserRouter>
-        <Provider store={Store}>
-            <App/>
-        </Provider>
-    </BrowserRouter>
+    // <BrowserRouter>
+    //     <Provider store={Store}>
+    //         <App/>
+    //     </Provider>
+    // </BrowserRouter> 
+
+    // <ListeProduits/> 
+
+    <App/>
 
     
 
